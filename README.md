@@ -1,9 +1,9 @@
-# TRASH TRAVELLER
+# TRASH IT!
 ### A Pixel-Art Waste Segregation Game
 
 ## About the Project
 
-Trash Traveller is an educational pixel-art game developed using Processing (Java). The game follows a traveller who encounters different types of waste and must sort them into their correct categories.
+Trash It! is an educational pixel-art game developed using Processing (Java). The game follows a traveller who encounters different types of waste and must sort them into their correct categories.
 
 The project aims to promote awareness of proper waste segregation through a simple and interactive gaming experience.
 
